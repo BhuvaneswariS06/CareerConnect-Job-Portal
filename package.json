@@ -1,0 +1,8 @@
+{
+  "name": "careerconnect-job-portal",
+  "version": "1.0.0",
+  "description": "CareerConnect job portal using HTML, CSS, JavaScript and Node.js",
+  "main": "server/server.js",
+  "scripts": {"start": "node server/server.js"},
+  "dependencies": {"express": "^5.1.0"}
+}
